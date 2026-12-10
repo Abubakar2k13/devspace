@@ -1,0 +1,41 @@
+
+{% extends 'base.html' %}
+
+{% block title %}New Project — DevSpace{% endblock %}
+
+{% block content %}
+
+<section class="dashboard">
+
+    <p class="eyebrow">PROJECT MANAGEMENT</p>
+
+    <h1 class="page-heading">Create a project</h1>
+
+    <p class="page-description">
+        Add a new project to your development workspace.
+    </p>
+
+    <form method="POST" class="project-form">
+
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <div class="form-actions">
+
+            <button type="submit" class="button">
+                Create Project
+            </button>
+
+            <a href="{% url 'project_list' %}"
+               class="button secondary">
+                Cancel
+            </a>
+
+        </div>
+
+    </form>
+
+</section>
+
+{% endblock %}

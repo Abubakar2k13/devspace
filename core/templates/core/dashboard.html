@@ -23,40 +23,71 @@
 
     <div class="stats-grid">
 
-        <div class="stat-card">
-            <p>Total Projects</p>
-            <h2>0</h2>
-        </div>
+        <div class="stats-grid">
 
-        <div class="stat-card">
-            <p>Active Projects</p>
-            <h2>0</h2>
-        </div>
+    <div class="stat-card">
+        <p>Total Projects</p>
+        <h2>{{ total_projects }}</h2>
+    </div>
 
-        <div class="stat-card">
-            <p>Completed Tasks</p>
-            <h2>0</h2>
-        </div>
+    <div class="stat-card">
+        <p>Active Projects</p>
+        <h2>{{ active_projects }}</h2>
+    </div>
 
-        <div class="stat-card">
-            <p>Coding Hours</p>
-            <h2>0</h2>
-        </div>
+    <div class="stat-card">
+        <p>Completed Projects</p>
+        <h2>{{ completed_projects }}</h2>
+    </div>
+
+    <div class="stat-card">
+        <p>Development Workspace</p>
+        <h2>DevSpace</h2>
+    </div>
+
+</div>
+
+<div class="dashboard-section">
+
+    <h2>Your Projects</h2>
+
+    <div class="project-list">
+
+        {% for project in recent_projects %}
+
+            <article class="project-card">
+
+                <div class="project-card-top">
+                    <h2>{{ project.name }}</h2>
+
+                    <span class="project-status">
+                        {{ project.get_status_display }}
+                    </span>
+                </div>
+
+                <p class="project-description">
+                    {{ project.description|default:"No description provided." }}
+                </p>
+
+            </article>
+
+        {% empty %}
+
+            <div class="empty-state">
+                <h3>No projects yet</h3>
+                <p>Your projects will appear here.</p>
+            </div>
+
+        {% endfor %}
 
     </div>
 
-    <div class="dashboard-section">
-        <h2>Your Projects</h2>
+    <br>
 
-        <div class="empty-state">
-            <h3>No projects yet</h3>
-            <p>
-                Your projects will appear here once
-                you create your first one.
-            </p>
-        </div>
-    </div>
+    <a href="{% url 'project_list' %}" class="button secondary">
+        View all projects
+    </a>
 
-</section>
+</div>
 
 {% endblock %}

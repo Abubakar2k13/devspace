@@ -1,0 +1,79 @@
+
+{% extends 'base.html' %}
+
+{% block title %}My Projects — DevSpace{% endblock %}
+
+{% block content %}
+
+<section class="dashboard">
+
+    <div class="dashboard-heading">
+
+        <div>
+            <p class="eyebrow">YOUR WORKSPACE</p>
+            <h1>My Projects</h1>
+            <p class="description">
+                Manage everything you're building.
+            </p>
+        </div>
+
+        <a href="{% url 'project_create' %}"
+           class="button">
+            + New Project
+        </a>
+
+    </div>
+
+    <div class="project-list">
+
+        {% for project in projects %}
+
+            <article class="project-card">
+
+                <div class="project-card-top">
+
+                    <h2>{{ project.name }}</h2>
+
+                    <span class="project-status">
+                        {{ project.get_status_display }}
+                    </span>
+
+                </div>
+
+                <p class="project-description">
+                    {{ project.description|default:"No description provided." }}
+                </p>
+
+                <div class="project-meta">
+                    <span>{{ project.category }}</span>
+                    <span>{{ project.get_priority_display }} priority</span>
+                </div>
+
+            </article>
+
+        {% empty %}
+
+            <div class="empty-state">
+
+                <h3>No projects yet</h3>
+
+                <p>
+                    Create your first project to get started.
+                </p>
+
+                <br>
+
+                <a href="{% url 'project_create' %}"
+                   class="button">
+                    Create your first project
+                </a>
+
+            </div>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+{% endblock %}

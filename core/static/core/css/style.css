@@ -253,3 +253,135 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+
+/* General page headings */
+
+.page-heading {
+    font-size: 38px;
+    letter-spacing: -1.5px;
+    margin-bottom: 12px;
+}
+
+.page-description {
+    color: #a0a2a8;
+    margin-bottom: 35px;
+    font-size: 15px;
+}
+
+/* Project form */
+
+.project-form {
+    max-width: 700px;
+    background: #17181b;
+    border: 1px solid #303136;
+    padding: 30px;
+}
+
+.project-form p {
+    margin-bottom: 23px;
+}
+
+.project-form label {
+    display: block;
+    color: #d4d4d8;
+    font-size: 14px;
+    margin-bottom: 9px;
+}
+
+.project-form input,
+.project-form textarea,
+.project-form select {
+    width: 100%;
+    padding: 12px;
+    background: #101113;
+    color: #f1f1f1;
+    border: 1px solid #393a40;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.project-form input:focus,
+.project-form textarea:focus,
+.project-form select:focus {
+    border-color: #a0a2a8;
+}
+
+.project-form select option {
+    background: #17181b;
+}
+
+.project-form .helptext {
+    color: #858b95;
+    font-size: 12px;
+}
+
+.project-form .errorlist {
+    color: #f08080;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+/* Project cards */
+
+.project-list {
+    display: grid;
+    gap: 14px;
+}
+
+.project-card {
+    padding: 25px;
+    background: #17181b;
+    border: 1px solid #303136;
+}
+
+.project-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.project-card h2 {
+    font-size: 19px;
+}
+
+.project-status {
+    font-size: 12px;
+    color: #b4b4bc;
+}
+
+.project-description {
+    margin-top: 15px;
+    color: #a0a2a8;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.project-meta {
+    display: flex;
+    gap: 22px;
+    margin-top: 20px;
+    color: #858b95;
+    font-size: 12px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .project-form {
+        padding: 20px;
+    }
+
+    .project-card-top {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
