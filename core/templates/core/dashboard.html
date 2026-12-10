@@ -1,0 +1,62 @@
+
+{% extends 'base.html' %}
+
+{% block title %}Dashboard — DevSpace{% endblock %}
+
+{% block content %}
+
+<section class="dashboard">
+
+    <div class="dashboard-heading">
+        <div>
+            <p class="eyebrow">YOUR WORKSPACE</p>
+            <h1>Dashboard</h1>
+            <p class="description">
+                An overview of your development workspace.
+            </p>
+        </div>
+
+        <a href="#" class="button">
+            + New Project
+        </a>
+    </div>
+
+    <div class="stats-grid">
+
+        <div class="stat-card">
+            <p>Total Projects</p>
+            <h2>0</h2>
+        </div>
+
+        <div class="stat-card">
+            <p>Active Projects</p>
+            <h2>0</h2>
+        </div>
+
+        <div class="stat-card">
+            <p>Completed Tasks</p>
+            <h2>0</h2>
+        </div>
+
+        <div class="stat-card">
+            <p>Coding Hours</p>
+            <h2>0</h2>
+        </div>
+
+    </div>
+
+    <div class="dashboard-section">
+        <h2>Your Projects</h2>
+
+        <div class="empty-state">
+            <h3>No projects yet</h3>
+            <p>
+                Your projects will appear here once
+                you create your first one.
+            </p>
+        </div>
+    </div>
+
+</section>
+
+{% endblock %}

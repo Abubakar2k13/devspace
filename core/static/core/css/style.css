@@ -1,0 +1,255 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101113;
+    color: #f1f1f1;
+    min-height: 100vh;
+}
+
+.navbar {
+    height: 76px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #292a2d;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    color: #f1f1f1;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+.hero {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 155px 8% 145px;
+}
+
+.eyebrow {
+    color: #92969e;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    font-size: clamp(44px, 7vw, 76px);
+    line-height: 1.08;
+    letter-spacing: -4px;
+    font-weight: 600;
+    max-width: 850px;
+    margin-bottom: 28px;
+}
+
+.hero h1 span {
+    color: #858b95;
+}
+
+.description {
+    color: #a0a2a8;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 560px;
+    margin-bottom: 36px;
+}
+
+.button {
+    display: inline-block;
+    padding: 14px 22px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid #e8e8e8;
+    background: #e8e8e8;
+    color: #101113;
+    transition: background 0.2s;
+}
+
+.button:hover {
+    background: white;
+}
+
+.secondary {
+    background: transparent;
+    color: #e8e8e8;
+    border-color: #414348;
+    margin-left: 10px;
+}
+
+.secondary:hover {
+    background: #222428;
+}
+
+.divider {
+    border: none;
+    border-top: 1px solid #292a2d;
+}
+
+.about {
+    max-width: 1100px;
+    margin: auto;
+    padding: 65px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.about h2 {
+    font-size: 25px;
+}
+
+.about p {
+    color: #a0a2a8;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.footer {
+    padding: 28px 8%;
+    border-top: 1px solid #292a2d;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    color: #777b83;
+    font-size: 13px;
+}
+
+@media (max-width: 650px) {
+    .hero {
+        padding-top: 105px;
+        padding-bottom: 100px;
+    }
+
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .footer {
+        flex-direction: column;
+    }
+}
+
+/* Dashboard */
+
+.dashboard {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 65px 8%;
+}
+
+.dashboard-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 45px;
+}
+
+.dashboard-heading h1 {
+    font-size: 38px;
+    letter-spacing: -1.5px;
+    margin-bottom: 12px;
+}
+
+.dashboard-heading .description {
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.stat-card {
+    border: 1px solid #303136;
+    padding: 24px;
+    background: #17181b;
+}
+
+.stat-card p {
+    color: #999da5;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.stat-card h2 {
+    font-size: 32px;
+    font-weight: 600;
+}
+
+.dashboard-section {
+    margin-top: 55px;
+}
+
+.dashboard-section h2 {
+    font-size: 21px;
+    margin-bottom: 22px;
+}
+
+.empty-state {
+    border: 1px solid #303136;
+    background: #141518;
+    padding: 55px 25px;
+    text-align: center;
+}
+
+.empty-state h3 {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.empty-state p {
+    color: #92969e;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+@media (max-width: 800px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .dashboard-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+}
